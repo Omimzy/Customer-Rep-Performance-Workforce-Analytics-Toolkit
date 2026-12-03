@@ -1,0 +1,120 @@
+[11/30/26, 9:35:00 AM] +234 800 000 0002: Order number: 1001
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[11/30/26, 9:37:00 AM] Amina Yusuf reps: Noted
+[11/30/26, 10:13:00 AM] +234 800 000 0005: Order number: 1002
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[11/30/26, 10:15:00 AM] Amina Yusuf reps: Noted
+[11/30/26, 10:55:00 AM] +234 800 000 0004: Order number: 1003
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[11/30/26, 10:57:00 AM] Amina Yusuf reps: Okay
+[11/30/26, 11:13:00 AM] +234 800 000 0005: Order number: 1004
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[11/30/26, 12:23:00 PM] Amina Yusuf reps: Noted
+[11/30/26, 12:04:00 PM] +234 800 000 0005: Order number: 1005
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[11/30/26, 12:08:00 PM] Amina Yusuf reps: Noted
+[11/30/26, 12:54:00 PM] +234 800 000 0002: Order number: 1006
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[11/30/26, 12:58:00 PM] Chidi Okafor reps: Noted
+[11/30/26, 1:45:00 PM] +234 800 000 0003: Order number: 1007
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[11/30/26, 2:10:00 PM] Amina Yusuf reps: Calling the customer now, will update you by 3pm
+[11/30/26, 2:23:00 PM] +234 800 000 0001: Order number: 1008
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[11/30/26, 2:48:00 PM] Amina Yusuf reps: Calling the customer now, will update you by 3pm
+[12/1/26, 9:46:00 AM] +234 800 000 0005: Order number: 1009
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/1/26, 9:58:00 AM] Chidi Okafor reps: Okay
+[12/1/26, 10:24:00 AM] +234 800 000 0003: Order number: 1010
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[12/1/26, 11:34:00 AM] Amina Yusuf reps: Calling the customer now, will update you by 3pm
+[12/1/26, 10:44:00 AM] +234 800 000 0005: Order number: 1011
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/1/26, 10:51:00 AM] Chidi Okafor reps: Okay
+[12/1/26, 11:17:00 AM] +234 800 000 0005: Order number: 1012
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[12/1/26, 11:42:00 AM] Amina Yusuf reps: Okay
+[12/1/26, 11:42:00 AM] +234 800 000 0003: Order number: 1013
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[12/1/26, 11:54:00 AM] Chidi Okafor reps: Noted
+[12/1/26, 12:01:00 PM] +234 800 000 0005: Order number: 1014
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/1/26, 1:11:00 PM] Chidi Okafor reps: Confirmed with the warehouse, rider assigned, delivery today
+[12/1/26, 12:54:00 PM] +234 800 000 0004: Order number: 1015
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/1/26, 12:56:00 PM] Amina Yusuf reps: Confirmed with the warehouse, rider assigned, delivery today
+[12/1/26, 1:39:00 PM] +234 800 000 0001: Order number: 1016
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[12/1/26, 2:49:00 PM] Chidi Okafor reps: Okay
+[12/2/26, 9:33:00 AM] +234 800 000 0004: Order number: 1017
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/2/26, 9:45:00 AM] Amina Yusuf reps: Confirmed with the warehouse, rider assigned, delivery today
+[12/2/26, 9:58:00 AM] +234 800 000 0005: Order number: 1018
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[12/2/26, 10:00:00 AM] Chidi Okafor reps: Calling the customer now, will update you by 3pm
+[12/2/26, 10:31:00 AM] +234 800 000 0002: Order number: 1019
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[12/2/26, 10:43:00 AM] Chidi Okafor reps: Okay
+[12/2/26, 10:51:00 AM] +234 800 000 0002: Order number: 1020
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/2/26, 11:16:00 AM] Chidi Okafor reps: Confirmed with the warehouse, rider assigned, delivery today
+[12/2/26, 11:14:00 AM] +234 800 000 0004: Order number: 1021
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/2/26, 11:21:00 AM] Chidi Okafor reps: Okay
+[12/2/26, 11:43:00 AM] +234 800 000 0002: Order number: 1022
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Amina Yusuf reps @Supervisor Bello please confirm
+[12/2/26, 11:47:00 AM] Amina Yusuf reps: Calling the customer now, will update you by 3pm
+[12/2/26, 12:12:00 PM] +234 800 000 0001: Order number: 1023
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/2/26, 12:19:00 PM] Amina Yusuf reps: Confirmed with the warehouse, rider assigned, delivery today
+[12/2/26, 12:27:00 PM] +234 800 000 0002: Order number: 1024
+Customer name: Test Customer
+Customer address: 1 Sample Street
+@Chidi Okafor reps @Supervisor Bello please confirm
+[12/2/26, 12:52:00 PM] Chidi Okafor reps: Confirmed with the warehouse, rider assigned, delivery today

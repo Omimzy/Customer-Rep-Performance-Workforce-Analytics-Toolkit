@@ -1,0 +1,8 @@
+{
+  "name": "rep-performance-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds the supervisor training deck",
+  "scripts": { "deck": "node scripts/build_supervisor_deck.js" },
+  "dependencies": { "pptxgenjs": "^3.12.0" }
+}
